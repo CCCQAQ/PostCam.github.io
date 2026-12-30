@@ -1,21 +1,17 @@
-window.HELP_IMPROVE_VIDEOJS = false;
+const copyButton = document.getElementById('copy-bibtex');
+const citation = document.getElementById('bibtex-code');
+const copyLabel = copyButton.querySelector('[aria-live]');
+let resetLabel;
 
-
-$(document).ready(function() {
-    // Check for click events on the navbar burger icon
-
-    var options = {
-			slidesToScroll: 1,
-			slidesToShow: 1,
-			loop: true,
-			infinite: true,
-			autoplay: true,
-			autoplaySpeed: 5000,
-    }
-
-		// Initialize all div with carousel class
-    var carousels = bulmaCarousel.attach('.carousel', options);
-	
-    bulmaSlider.attach();
-
-})
+copyButton.addEventListener('click', async () => {
+  clearTimeout(resetLabel);
+  try {
+    await navigator.clipboard.writeText(citation.textContent);
+    copyLabel.textContent = 'Copied!';
+  } catch {
+    const selection = window.getSelection();
+    selection.selectAllChildren(citation);
+    copyLabel.textContent = 'Text selected';
+  }
+  resetLabel = setTimeout(() => { copyLabel.textContent = 'Copy'; }, 2500);
+});

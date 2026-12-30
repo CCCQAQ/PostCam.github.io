@@ -28,7 +28,102 @@ body {
 }
 
 
-.publication-title {
+.publication-header.hero-body {
+  padding-bottom: 1.5rem;
+}
+
+.publication-title.title {
+  font-size: 2.5rem;
+  line-height: 1.16;
+  text-wrap: balance;
+  margin-bottom: 1rem;
+}
+
+.publication-authors {
+  max-width: 800px;
+  margin: 0 auto;
+  text-wrap: balance;
+}
+
+.affiliations, .publication-links, .bibtex-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1rem;
+  margin-top: 0.75rem;
+}
+
+.publication-links {
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.bibtex-header {
+  justify-content: space-between;
+  margin: 0 0 1rem;
+}
+
+.bibtex-header .title {
+  margin: 0;
+}
+
+#BibTeX pre {
+  border-radius: 6px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+#BibTeX code {
+  white-space: inherit;
+}
+
+.demo-labels {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  #BibTeX pre {
+    padding: 1rem;
+    white-space: pre-line;
+    font-size: 0.8rem;
+  }
+
+  .publication-title.title {
+    font-size: 1.7rem;
+  }
+
+  .publication-header .publication-authors {
+    font-size: 1rem !important;
+  }
+
+  .affiliations {
+    font-size: 0.875rem;
+  }
+
+  .publication-links .button {
+    font-size: 0.875rem;
+  }
+
+  .hero .columns {
+    margin-inline: 0;
+  }
+
+  .hero .column {
+    min-width: 0;
+    padding-inline: 0;
+  }
+
+  .hero .has-text-justified {
+    text-align: left !important;
+  }
+
+  .demo-labels {
+    font-size: 0.7rem;
+  }
 }
 
 .publication-banner {
@@ -56,8 +151,9 @@ body {
 }
 
 .publication-venue {
-    color: #555;
-    width: fit-content;
+    color: #166490;
+    font-size: 1.5rem;
+    margin: 0 auto 1rem;
     font-weight: bold;
 }
 
