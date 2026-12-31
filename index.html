@@ -18,7 +18,6 @@
   <link rel="stylesheet" href="static/css/bulma.min.css">
   <link rel="stylesheet" href="static/css/index.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/index.js"></script>
 </head>
 <body>
   <section class="hero">
@@ -54,9 +53,6 @@
           </a>
           <a href="https://huggingface.co/CCQAQ/PostCam" class="button is-rounded is-dark">
             <span class="icon" aria-hidden="true"><i class="fas fa-download"></i></span><span>Weights</span>
-          </a>
-          <a href="#BibTeX" class="button is-rounded is-dark">
-            <span class="icon" aria-hidden="true"><i class="fas fa-quote-right"></i></span><span>BibTeX</span>
           </a>
         </nav>
       </div>
@@ -221,8 +217,7 @@
 
             <div class="content has-text-justified my_link">
                 <p>
-                  We compare the proposed PostCam with state-of-the-art camera-controlled video-to-video generation methods including DaS <a href="#ref-das">[1]</a>, TrajectoryCrafter <a href="#ref-trajcrafter">[2]</a>, and ReCamMaster <a href="#ref-recamaster">[3]</a>.
-                </p>
+                  We compare the proposed PostCam with state-of-the-art camera-controlled video-to-video generation methods including DaS, TrajectoryCrafter, and ReCamMaster.
                 <!-- <p><br></p> -->
 
             <div class="columns is-centered has-text-justified">
@@ -237,51 +232,6 @@
     </div>
   </section>
 
-
-  <section class="hero is-small">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered has-text-centered">
-          <div class="column custom-width">
-            <!-- <h2 class="title is-2"></h2> -->
-            <div class="content has-text-justified" style="margin-top: -0px;">
-              
-              <b>Reference:</b> <br>
-                <a name="ref-das" id="ref-das"></a>
-                [1] Gu Z, Yan R, Lu J, et al. Diffusion as shader: 3d-aware video diffusion for versatile video generation control[C]//Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers. 2025: 1-12.<br>
-                <a name="ref-trajcrafter" id="ref-trajcrafter"></a>
-                [2] YU M, Hu W, Xing J, et al. Trajectorycrafter: Redirecting camera trajectory for monocular videos via diffusion models[J]. arXiv preprint arXiv:2503.05638, 2025.<br>
-                <a name="ref-recamaster" id="ref-recamaster"></a>
-                [3] Bai J, Xia M, Fu X, et al. Recammaster: Camera-controlled generative rendering from a single video[J]. arXiv preprint arXiv:2503.11647, 2025.<br>
-                <br>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-  <section class="section" id="BibTeX" aria-labelledby="citation-heading">
-    <div class="container is-max-desktop">
-      <div class="bibtex-header">
-        <h2 class="title is-3" id="citation-heading">BibTeX</h2>
-        <button type="button" id="copy-bibtex" class="button is-rounded is-dark">
-          <span class="icon" aria-hidden="true"><i class="fas fa-copy"></i></span>
-          <span aria-live="polite">Copy</span>
-        </button>
-      </div>
-      <pre><code id="bibtex-code">@article{chen2025postcam,
-  title   = {{PostCam}: Camera-Controllable Novel-View Video Generation
-             with Query-Shared Cross-Attention},
-  author  = {Chen, Yipeng and Ye, Zhichao and Fan, Zhenzhou and Chen, Xinyu
-             and Zhang, Xiaoyu and Liu, Jialin and Wang, Nan
-             and Zhang, Guofeng and Liu, Haomin},
-  journal = {arXiv preprint arXiv:2511.17185},
-  year    = {2025},
-  url     = {https://arxiv.org/abs/2511.17185}
-}</code></pre>
-    </div>
-  </section>
 
   <footer class="footer">
   <div class="container">

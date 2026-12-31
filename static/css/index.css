@@ -45,7 +45,7 @@ body {
   text-wrap: balance;
 }
 
-.affiliations, .publication-links, .bibtex-header {
+.affiliations, .publication-links {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -59,39 +59,20 @@ body {
   margin-top: 1.25rem;
 }
 
-.bibtex-header {
-  justify-content: space-between;
-  margin: 0 0 1rem;
-}
-
-.bibtex-header .title {
-  margin: 0;
-}
-
-#BibTeX pre {
-  border-radius: 6px;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-  line-height: 1.6;
-}
-
-#BibTeX code {
-  white-space: inherit;
-}
-
 .demo-labels {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   text-align: center;
 }
 
-@media screen and (max-width: 768px) {
-  #BibTeX pre {
-    padding: 1rem;
-    white-space: pre-line;
-    font-size: 0.8rem;
+@media screen and (max-width: 479px) {
+  .publication-links {
+    display: grid;
+    grid-template-columns: repeat(2, 7rem);
   }
+}
 
+@media screen and (max-width: 768px) {
   .publication-title.title {
     font-size: 1.7rem;
   }
